@@ -1,0 +1,11 @@
+process.env.NODE_ENV = "test";
+process.env.DATABASE_URL ||= "postgres://test:test@localhost:5432/growthhub_test";
+process.env.REDIS_URL ||= "redis://localhost:6379";
+process.env.JWT_ACCESS_SECRET ||= "test-access-secret";
+process.env.JWT_REFRESH_SECRET ||= "test-refresh-secret";
+process.env.MTN_API_BASE_URL ||= "https://sandbox.mtn-aggregator.example.com";
+process.env.MTN_API_KEY ||= "test-key";
+process.env.MTN_CALLBACK_SHARED_SECRET ||= "test-shared-secret";
+process.env.SMS_GATEWAY_BASE_URL ||= "https://sandbox.sms-gateway.example.com";
+process.env.SMS_GATEWAY_API_KEY ||= "test-key";
+process.env.AI_PROVIDER ||= "mock";
